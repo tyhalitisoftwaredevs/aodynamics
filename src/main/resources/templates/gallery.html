@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse the AODynamics store gallery for laptops, gaming gear, chargers, phone stands, PC stands, and accessories.">
+    <title>Store Gallery | AODynamics</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+    <script defer th:src="@{/js/gallery.js}"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('gallery')}"></header>
+    <main id="main">
+        <section class="page-hero gallery-hero">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A LOOK INSIDE THE STORE</p>
+            <h1>Useful tech for <span>work, play, and everyday.</span></h1>
+            <p>Explore a selection of devices and accessories AODynamics can help you find. Ask us about current models, compatibility, and availability.</p>
+        </section>
+        <section class="gallery-section section-padded">
+            <div class="gallery-toolbar">
+                <div>
+                    <p class="eyebrow">THE STORE GALLERY</p>
+                    <h2>Find your next favourite.</h2>
+                </div>
+                <div class="gallery-filters" role="group" aria-label="Filter store gallery">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+                    <button class="filter-button" type="button" data-filter="devices" aria-pressed="false">Devices</button>
+                    <button class="filter-button" type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <article class="gallery-card" data-category="devices">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/laptop.svg}" alt="Illustration of a modern laptop"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>COMPUTERS</span><span class="meta-spark">✦</span></div>
+                        <h3>Laptops</h3>
+                        <p>Everyday computing, study, creative work, and more.</p>
+                    </div>
+                </article>
+                <article class="gallery-card" data-category="devices">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/controller.svg}" alt="Illustration of a wireless gaming controller"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>GAMING</span><span class="meta-spark">✦</span></div>
+                        <h3>Joysticks &amp; controllers</h3>
+                        <p>Gear up for gaming, with options for different setups.</p>
+                    </div>
+                </article>
+                <article class="gallery-card" data-category="accessories">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/charger.svg}" alt="Illustration of a compact charger and cable"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>POWER</span><span class="meta-spark">✦</span></div>
+                        <h3>Chargers &amp; adapters</h3>
+                        <p>Power essentials for compatible phones and computers.</p>
+                    </div>
+                </article>
+                <article class="gallery-card" data-category="accessories">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/phone-stand.svg}" alt="Illustration of a desktop phone stand"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>DESK SETUP</span><span class="meta-spark">✦</span></div>
+                        <h3>Phone stands</h3>
+                        <p>Keep your phone visible and within easy reach.</p>
+                    </div>
+                </article>
+                <article class="gallery-card" data-category="accessories">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/pc-stand.svg}" alt="Illustration of a desktop PC tower stand"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>DESK SETUP</span><span class="meta-spark">✦</span></div>
+                        <h3>PC stands &amp; risers</h3>
+                        <p>Make room for your tower and tidy up your workspace.</p>
+                    </div>
+                </article>
+                <article class="gallery-card" data-category="accessories">
+                    <div class="gallery-art"><img th:src="@{/images/gallery/gaming-gear.svg}" alt="Illustration of a headset, keyboard, and mouse"></div>
+                    <div class="gallery-card-copy">
+                        <div class="gallery-card-meta"><span>GAMING &amp; ACCESSORIES</span><span class="meta-spark">✦</span></div>
+                        <h3>Gaming gear &amp; extras</h3>
+                        <p>Headsets, keyboards, mice, and handy everyday add-ons.</p>
+                    </div>
+                </article>
+            </div>
+            <p class="gallery-disclaimer">Illustrations are representative, not specific product models. Selection and availability may vary—contact us to check what’s currently in store.</p>
+        </section>
+        <section class="cta-band">
+            <div>
+                <p class="eyebrow eyebrow-light">LOOKING FOR SOMETHING SPECIFIC?</p>
+                <h2>We can help you find the right fit.</h2>
+                <p>Tell us what device or accessory you’re looking for and how you’ll use it.</p>
+            </div>
+            <a class="button button-light" th:href="@{/contact}">Ask about products <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>

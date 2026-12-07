@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact AODynamics about technology services, repairs, projects, and support.">
+    <title>Contact | AODynamics</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('contact')}"></header>
+    <main id="main">
+        <section class="contact-layout section-padded">
+            <div class="contact-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> GET IN TOUCH</p>
+                <h1>Let’s find your <span>next step.</span></h1>
+                <p class="contact-lede">Tell us a little about what you need. We’ll keep it straightforward and get your inquiry to the right place.</p>
+                <div class="contact-details">
+                    <div th:if="${contactEmail != null and !#strings.isEmpty(contactEmail)}">
+                        <span class="detail-label">EMAIL</span>
+                        <a th:href="'mailto:' + ${contactEmail}" th:text="${contactEmail}"></a>
+                    </div>
+                    <div th:if="${phone != null and !#strings.isEmpty(phone)}">
+                        <span class="detail-label">PHONE</span>
+                        <a th:href="'tel:' + ${#strings.replace(phone, ' ', '')}" th:text="${phone}"></a>
+                    </div>
+                    <div th:if="${address != null and !#strings.isEmpty(address)}">
+                        <span class="detail-label">LOCATION</span>
+                        <p th:text="${address}"></p>
+                    </div>
+                </div>
+                <p class="response-note">Prefer to start with a quick question? Choose a service and give us a little context below.</p>
+            </div>
+            <form class="contact-form" th:action="@{/contact}" th:object="${form}" method="post">
+                <h2>Send an inquiry</h2>
+                <p class="form-intro">Fields marked <span aria-hidden="true">*</span> are required.</p>
+                <div class="form-error" th:if="${#fields.hasGlobalErrors()}" role="alert">
+                    <p th:each="error : ${#fields.globalErrors()}" th:text="${error}"></p>
+                </div>
+                <div class="form-row">
+                    <label for="name">Your name <span aria-hidden="true">*</span></label>
+                    <input id="name" type="text" th:field="*{name}" autocomplete="name" maxlength="100" required>
+                    <small class="field-error" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></small>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email address <span aria-hidden="true">*</span></label>
+                    <input id="email" type="email" th:field="*{email}" autocomplete="email" maxlength="254" required>
+                    <small class="field-error" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></small>
+                </div>
+                <div class="form-row">
+                    <label for="service">What can we help with? <span aria-hidden="true">*</span></label>
+                    <select id="service" th:field="*{service}" required>
+                        <option value="">Choose a service</option>
+                        <option value="Website or app development">Website or app development</option>
+                        <option value="Computer repair or upgrade">Computer repair or upgrade</option>
+                        <option value="Software or tech support">Software or tech support</option>
+                        <option value="Training or consultation">Training or consultation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <small class="field-error" th:if="${#fields.hasErrors('service')}" th:errors="*{service}"></small>
+                </div>
+                <div class="form-row">
+                    <label for="message">A few details <span aria-hidden="true">*</span></label>
+                    <textarea id="message" th:field="*{message}" rows="5" maxlength="2000" required></textarea>
+                    <small class="field-error" th:if="${#fields.hasErrors('message')}" th:errors="*{message}"></small>
+                    <small class="field-hint">Up to 2,000 characters.</small>
+                </div>
+                <div class="honeypot" aria-hidden="true">
+                    <label for="website">Leave this field empty</label>
+                    <input id="website" type="text" th:field="*{website}" tabindex="-1" autocomplete="off">
+                </div>
+                <button class="button button-primary form-submit" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+                <p class="privacy-note">Your details are stored with your inquiry so AODynamics can respond. Please don’t include passwords or sensitive account information.</p>
+            </form>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>

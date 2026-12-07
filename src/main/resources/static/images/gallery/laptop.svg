@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <rect width="480" height="320" rx="22" fill="#E8F7F4"/>
+  <circle cx="394" cy="73" r="44" fill="#D6F0EB"/>
+  <circle cx="79" cy="251" r="26" fill="#D6F0EB"/>
+  <rect x="108" y="55" width="264" height="181" rx="15" fill="#263751"/>
+  <rect x="118" y="65" width="244" height="161" rx="8" fill="#fff"/>
+  <path d="M118 83a8 8 0 0 1 8-8h228a8 8 0 0 1 8 8v14H118V83Z" fill="#F0F4F6"/>
+  <circle cx="131" cy="85" r="3" fill="#F3A75D"/>
+  <circle cx="142" cy="85" r="3" fill="#8FDCD0"/>
+  <circle cx="153" cy="85" r="3" fill="#C5D1D8"/>
+  <rect x="139" y="117" width="77" height="6" rx="3" fill="#168E83"/>
+  <rect x="139" y="134" width="154" height="12" rx="6" fill="#E6EDF0"/>
+  <rect x="139" y="153" width="116" height="8" rx="4" fill="#E6EDF0"/>
+  <rect x="139" y="178" width="58" height="20" rx="6" fill="#18C6B4"/>
+  <path d="M81 242h318l-21 20H102l-21-20Z" fill="#BAC8D1"/>
+  <path d="M206 245h68l-5 7h-58l-5-7Z" fill="#8FA2B0"/>
+</svg>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<body>
+<header class="site-header" th:fragment="header(activePage)">
+    <a class="brand" th:href="@{/}" aria-label="AODynamics home">
+        <span class="brand-mark" aria-hidden="true">AO</span>
+        <span>AODynamics</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a th:href="@{/}" th:classappend="${activePage == 'home'} ? 'active'">Home</a>
+        <a th:href="@{/services}" th:classappend="${activePage == 'services'} ? 'active'">Services</a>
+        <a th:href="@{/gallery}" th:classappend="${activePage == 'gallery'} ? 'active'">Gallery</a>
+        <a th:href="@{/about}" th:classappend="${activePage == 'about'} ? 'active'">About</a>
+        <a class="nav-cta" th:href="@{/contact}" th:classappend="${activePage == 'contact'} ? 'active'">Get in touch</a>
+    </nav>
+</header>
+
+<footer class="site-footer" th:fragment="footer">
+    <div class="footer-main">
+        <div>
+            <a class="brand footer-brand" th:href="@{/}">
+                <span class="brand-mark" aria-hidden="true">AO</span>
+                <span>AODynamics</span>
+            </a>
+            <p>Practical technology help for people with ideas, devices, and projects.</p>
+        </div>
+        <div class="footer-contact">
+            <h2>Contact</h2>
+            <a th:if="${contactEmail != null and !#strings.isEmpty(contactEmail)}"
+               th:href="'mailto:' + ${contactEmail}" th:text="${contactEmail}"></a>
+            <a th:if="${phone != null and !#strings.isEmpty(phone)}"
+               th:href="'tel:' + ${#strings.replace(phone, ' ', '')}" th:text="${phone}"></a>
+            <p th:if="${address != null and !#strings.isEmpty(address)}" th:text="${address}"></p>
+            <a th:href="@{/contact}">Send an inquiry</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© <span th:text="${T(java.time.Year).now().getValue()}">2026</span> AODynamics</span>
+        <span>Technology that works for you.</span>
+    </div>
+</footer>
+</body>
+</html>

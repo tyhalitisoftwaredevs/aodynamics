@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Your inquiry was received by AODynamics.">
+    <title>Inquiry received | AODynamics</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('contact')}"></header>
+    <main id="main" class="received-wrap">
+        <section class="received-card">
+            <span class="received-check" aria-hidden="true">✓</span>
+            <p class="eyebrow">INQUIRY RECEIVED</p>
+            <h1>Thanks for reaching out.</h1>
+            <p>Your inquiry has been recorded. Thank you for taking the time to tell us what you need.</p>
+            <a class="button button-primary" th:href="@{/}">Back to home <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>

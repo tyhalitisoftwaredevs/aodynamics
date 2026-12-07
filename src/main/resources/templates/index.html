@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Friendly technology services for students, creators, and small businesses. Explore AODynamics web, hardware, and IT support.">
+    <title>AODynamics | Technology that works for you</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('home')}"></header>
+    <main id="main">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> TECH HELP, MADE HUMAN</p>
+                <h1>Your ideas deserve <span>technology that works.</span></h1>
+                <p class="hero-lede">From a laptop that needs a little care to a business ready to get online, AODynamics makes tech easier to use and easier to trust.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" th:href="@{/services}">Explore our services <span aria-hidden="true">→</span></a>
+                    <a class="text-link" th:href="@{/about}">Meet AODynamics</a>
+                </div>
+                <div class="hero-proof">
+                    <span class="proof-icon" aria-hidden="true">✦</span>
+                    <p><strong>People-first support</strong><br>Clear advice, practical solutions.</p>
+                </div>
+            </div>
+            <div class="hero-art" aria-label="Illustration of technology devices" role="img">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="device laptop">
+                    <div class="laptop-screen">
+                        <div class="screen-top"><span></span><span></span><span></span></div>
+                        <div class="screen-content">
+                            <span class="screen-kicker">YOUR NEXT BIG IDEA</span>
+                            <span class="screen-line line-wide"></span>
+                            <span class="screen-line line-short"></span>
+                            <span class="screen-button"></span>
+                        </div>
+                    </div>
+                    <div class="laptop-base"></div>
+                </div>
+                <div class="floating-tag tag-build"><span>✦</span> BUILD</div>
+                <div class="floating-tag tag-fix"><span>⌘</span> FIX</div>
+                <div class="art-caption">Thoughtful tech, made for real life.</div>
+            </div>
+        </section>
+
+        <section class="audience-strip" aria-label="Who we help">
+            <p>GOOD TECH SHOULD WORK FOR</p>
+            <span>Students</span><i></i><span>Creators</span><i></i><span>Small businesses</span><i></i><span>Everyday problem-solvers</span>
+        </section>
+
+        <section class="section section-padded">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">HOW WE CAN HELP</p>
+                    <h2>One place for your tech needs.</h2>
+                </div>
+                <a class="text-link" th:href="@{/services}">See all services <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <span class="feature-number">01</span>
+                    <span class="feature-icon icon-teal" aria-hidden="true">↗</span>
+                    <h3>Build &amp; create</h3>
+                    <p>Websites, mobile apps, custom PCs, and digital foundations for your next idea.</p>
+                    <a th:href="@{/services#software}">Explore software <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-number">02</span>
+                    <span class="feature-icon icon-orange" aria-hidden="true">⌁</span>
+                    <h3>Repair &amp; improve</h3>
+                    <p>Friendly troubleshooting, laptop repairs, hardware upgrades, and device setup.</p>
+                    <a th:href="@{/services#hardware}">Explore hardware <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-number">03</span>
+                    <span class="feature-icon icon-blue" aria-hidden="true">✳</span>
+                    <h3>Learn &amp; get support</h3>
+                    <p>Clear tech advice, remote help, and practical training without the jargon.</p>
+                    <a th:href="@{/services#support}">Explore support <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div>
+                <p class="eyebrow eyebrow-light">LET’S MAKE IT WORK</p>
+                <h2>Have a tech challenge in mind?</h2>
+                <p>Tell us what you’re trying to do. We’ll help you find a practical next step.</p>
+            </div>
+            <a class="button button-light" th:href="@{/contact}">Start a conversation <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>

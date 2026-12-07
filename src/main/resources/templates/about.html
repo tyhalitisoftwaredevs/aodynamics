@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about AODynamics and our practical, people-first approach to technology support.">
+    <title>About | AODynamics</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('about')}"></header>
+    <main id="main">
+        <section class="page-hero">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> ABOUT AODYNAMICS</p>
+            <h1>Technology should open doors, <span>not add friction.</span></h1>
+            <p>AODynamics is built around a simple idea: people deserve technology help that is understandable, practical, and shaped around what they actually need.</p>
+        </section>
+        <section class="about-story section-padded">
+            <div class="story-marker"><span>AO</span><div></div></div>
+            <div class="story-copy">
+                <p class="eyebrow">OUR APPROACH</p>
+                <h2>Helpful first. Technical when it matters.</h2>
+                <p>We support students, tech-needy individuals, creators, and small businesses with a mix of software, hardware, and learning services. That might mean getting a device back on track, making a website idea real, or helping someone feel more confident with the tools they use every day.</p>
+                <p>We aim to explain options in plain language, keep recommendations grounded in your goals, and make the next step clear before work begins.</p>
+            </div>
+        </section>
+        <section class="values-section section-padded">
+            <div class="section-heading">
+                <div><p class="eyebrow">WHAT GUIDES US</p><h2>Better support starts with good principles.</h2></div>
+            </div>
+            <div class="values-grid">
+                <article><span>01</span><h3>Clarity</h3><p>No unnecessary jargon. We explain what’s happening and what your options are.</p></article>
+                <article><span>02</span><h3>Practicality</h3><p>Recommendations should fit your needs, budget, and the way you work.</p></article>
+                <article><span>03</span><h3>Curiosity</h3><p>Technology keeps changing. We keep learning so we can help you move forward.</p></article>
+            </div>
+        </section>
+        <section class="cta-band">
+            <div><p class="eyebrow eyebrow-light">A GOOD PLACE TO START</p><h2>Tell us what you’re working on.</h2><p>We’ll help you figure out a useful next step.</p></div>
+            <a class="button button-light" th:href="@{/contact}">Contact AODynamics <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore AODynamics software, hardware, repair, training, and technology support services.">
+    <title>Services | AODynamics</title>
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+    <header th:replace="~{fragments :: header('services')}"></header>
+    <main id="main">
+        <section class="page-hero">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> OUR SERVICES</p>
+            <h1>Good tech support for <span>what’s next.</span></h1>
+            <p>Whether you’re fixing a problem, starting a project, or choosing your next device, we’ll help make the technology part feel straightforward.</p>
+        </section>
+        <section class="service-section section-padded" id="software">
+            <div class="service-intro">
+                <span class="service-icon icon-teal" aria-hidden="true">↗</span>
+                <div><p class="eyebrow">01 / SOFTWARE &amp; DIGITAL</p><h2>Bring your ideas online.</h2><p>Useful digital experiences and everyday software help, sized to your needs.</p></div>
+            </div>
+            <div class="service-list">
+                <article><h3>Website development</h3><p>Custom websites for portfolios, student projects, and small businesses.</p></article>
+                <article><h3>Mobile app development</h3><p>App concepts and builds for entrepreneurs, teams, and local businesses.</p></article>
+                <article><h3>Setup &amp; troubleshooting</h3><p>Software installation, system tune-ups, issue diagnosis, and practical support.</p></article>
+                <article><h3>Digital confidence</h3><p>Security basics, patch planning, data recovery guidance, and online presence support.</p></article>
+            </div>
+        </section>
+        <section class="service-section service-section-tint section-padded" id="hardware">
+            <div class="service-intro">
+                <span class="service-icon icon-orange" aria-hidden="true">⌁</span>
+                <div><p class="eyebrow">02 / HARDWARE &amp; DEVICES</p><h2>Get more from your devices.</h2><p>Careful repairs and upgrades to help your equipment keep up with you.</p></div>
+            </div>
+            <div class="service-list">
+                <article><h3>Laptop &amp; desktop repair</h3><p>Diagnosis and repair for common hardware and performance problems.</p></article>
+                <article><h3>Upgrades &amp; custom PCs</h3><p>Memory and storage upgrades, plus custom systems for gaming and creative work.</p></article>
+                <article><h3>Device setup &amp; accessories</h3><p>Help choosing, setting up, and getting started with computers and useful accessories.</p></article>
+                <article><h3>Gadget &amp; gaming support</h3><p>Maintenance and help for selected smart devices and gaming setups.</p></article>
+            </div>
+        </section>
+        <section class="service-section section-padded" id="support">
+            <div class="service-intro">
+                <span class="service-icon icon-blue" aria-hidden="true">✳</span>
+                <div><p class="eyebrow">03 / SUPPORT &amp; LEARNING</p><h2>Make technology feel manageable.</h2><p>Get clear answers, build skills, and keep your tech working smoothly.</p></div>
+            </div>
+            <div class="service-list">
+                <article><h3>Tech consultations</h3><p>Independent advice on devices, software, upgrades, and project direction.</p></article>
+                <article><h3>IT training &amp; workshops</h3><p>Approachable sessions in computer basics, coding, and digital tools.</p></article>
+                <article><h3>Remote support</h3><p>Convenient guidance for common issues when an in-person visit is not practical.</p></article>
+                <article><h3>Maintenance plans</h3><p>Planned check-ins and support options for individuals and small businesses.</p></article>
+            </div>
+        </section>
+        <section class="offer-panel">
+            <div><p class="eyebrow">MADE TO BE ACCESSIBLE</p><h2>Good value, without the guesswork.</h2><p>Ask us about student discounts, service bundles, and maintenance options. We’ll confirm what’s available and agree on the scope before work begins.</p></div>
+            <a class="button button-primary" th:href="@{/contact}">Ask about an offer <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer th:replace="~{fragments :: footer}"></footer>
+</div>
+</body>
+</html>
